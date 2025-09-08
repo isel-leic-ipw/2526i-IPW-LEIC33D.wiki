@@ -66,9 +66,9 @@
 - Prototype-based object-orientation.
 - First-class functions.
 - Multi-paradigm:
-    - event-driven
-    - functional
-    - object-oriented
+    - event-driven,
+    - functional,
+    - object-oriented,
     - imperative and structured.
 
 ### Interpretation _vs._ Compilation
@@ -79,3 +79,8 @@
 - Recent browsers use a technology known as **Just-In-Time (JIT) compilation**.
     - Dynamic compilation when necessary.
     - Combines interpretation and compilation.
+
+### Browser Example
+
+- [Testing JavaScript Example.](../Week01/examples/testJS_Browser.html)
+    - With click event.
