@@ -39,7 +39,7 @@
 ## Evaluation
 
 ### Regular and Appeal Season
-- Learning outcomes are assessed individually in the following components: test $[T]$ + practical work $[P]$.
+- Learning outcomes are assessed individually in the following components: test $[T]$ + practical work $[E+P]$.
 
 - The final grade will be the best grade obtained through the following formula:
 
