@@ -37,6 +37,9 @@ console.log(x);  // Expression statement
     console.log(greeting + name);
     // → Hello ISEL
     ```
+- `var` and `let` are different according to the scope.
+    - They consider different scopes (we will study this later).
+
 
 ### Variables Names and Reserved Words
 
@@ -60,7 +63,7 @@ console.log(x);  // Expression statement
     variableNameExample
     ```
 
-- The last one is preferred (by convention).
+- The last one is preferred,  by convention, for variable names.
     - First letter of the words are capitalized, except for the first word.
 
 ---
@@ -192,7 +195,7 @@ console.log(x);  // Expression statement
         randomNum = Math.floor(Math.random() * 10);
     }
     while (randomNum != targetNum);
-    console.log("Need", count, "random experiments to reach the target");
+    console.log("Needs", count, "random experiments to reach the target");
     ```
 
 ### For
