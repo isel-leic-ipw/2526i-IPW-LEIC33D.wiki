@@ -274,6 +274,7 @@
         console.log(square(7));
         // → 49
     ```
+- Examples: - [Week02/function-declarations.js](../Week02/function-declarations.js)
 
 ### Closure
 -  A function that references variables/bindings from local scopes around it is called a **closure**. 
