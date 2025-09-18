@@ -152,7 +152,6 @@
 ### Mutability
 - Values of primitive type are immutable.
     - It is impossible to change values of those types.
-    - Do not confuse immutability with the constants (`const`).
     - Example: `let animal = 'cat'`
         - You can create a new string `'rat'` and re-assign it to the variable `animal`;
         - But the first letter of `'cat'` can't be changed.
