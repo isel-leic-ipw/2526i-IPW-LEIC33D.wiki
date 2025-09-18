@@ -1,12 +1,13 @@
 # IPW 26/25:
 
+- [Introduction to the Course Unit](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/00-Introduction-to-the-Course)
+
 ## Content
 
-1. [Introduction to the Course Unit](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/Introduction-to-the-Course)
-2. [JavaScript: Overview and Evolution](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/JS-Overview-and-Concepts)
-3. [JavaScript: Values, Types, and Operators](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/JS-Values-Types-Operators)
-4. [JavaScript: Program Structures](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/JS-Structures)
-5. [JavaScript: Functions](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/JS-Functions)
-6. [JavaScript: Objects and Arrays](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/JS-Objects-and-Arrays)
-7. [JavaScript: Higher-Order Functions](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/JS-Higher-Order-Functions)
+1. [JavaScript: Overview and Evolution](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/01-JS-Overview-and-Concepts)
+2. [JavaScript: Values, Types, and Operators](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/02-JS-Values-Types-Operators)
+3. [JavaScript: Program Structures](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/03-JS-Structures)
+4. [JavaScript: Functions](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/04-JS-Functions)
+5. [JavaScript: Objects and Arrays](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/05-JS-Objects-and-Arrays)
+6. [JavaScript: Higher-Order Functions](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/06-JS-Higher-Order-Functions)
 
