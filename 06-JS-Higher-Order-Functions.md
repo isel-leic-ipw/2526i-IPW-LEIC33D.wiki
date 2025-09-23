@@ -224,6 +224,29 @@
     // → 30
     ```
 
+### Callback Function: Other Arguments
+
+- The callback function from Array methods, such as `map`, `filter` or `forEach`, is called with the following arguments:
+    - *element*: the current element being processed in the array.
+        - The only one we've used so far.
+    - *index*: the index of the current element being processed in the array.
+    - *array*: the array the Array method (*e.g.*, `map()`) was called upon.
+- Example of usage of *index* and *array* arguments with `forEach`:
+    - Goal: modify all elements of an array to upper case.
+    ```js
+    const names = ['Ana', 'Bob'];
+
+    // This not work:
+    names.forEach(elem => elem.toUpperCase());
+    console.log(names); // Not modify the elements!
+    // → [ 'Ana', 'Bob' ]
+
+    // Ok, this work:
+    names.forEach((elem, index, theArray) => theArray[index] = elem.toUpperCase());
+    console.log(names); // The elements are in upper case.
+    // → [ 'ANA', 'BOB' ]
+    ```
+
 ## Exercises
 
 1. From the book Eloquent JavaScript: https://eloquentjavascript.net/05_higher_order.html#h-TcUD2vzyMe
