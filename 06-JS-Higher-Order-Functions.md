@@ -251,6 +251,8 @@
 
 - [Week03/higher-order-function.js](../Week03/higher-order-function.js)
 
+---
+
 ## Exercises
 
 1. From the book Eloquent JavaScript: https://eloquentjavascript.net/05_higher_order.html#h-TcUD2vzyMe
