@@ -80,6 +80,7 @@
 ### ForEach Built-in Array Method
 
 - There is a built-in method (`forEach`) available for an array.
+    - Documentation: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach
     - It is similar to for-of loop, as in `myForEach`.
     ```js
     const names = ["Ana", "Bob"];
@@ -119,6 +120,7 @@
 ### Filter Built-in Array Method
 
 - There is a built-in method (`filter`) available for an array.
+    - Documentation: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter
     ```js
     const arrEx = [1, 4, 3, 20, 11, 5, 2, 6, 8];
     console.log(arrEx.filter((n) => n % 2 == 0));
@@ -153,6 +155,7 @@
 ### Map Built-in Array Method
 
 - There is a built-in method (`map`) available for an array.
+    - Documentation: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
     ```js
     const arrEx = [1, 4, 3, 20, 11, 5, 2, 6, 8];
     console.log(arrEx.map((n) => n * n));
@@ -186,6 +189,8 @@
 ### Reduce Built-in Array Method
 
 - There is a built-in method (`reduce`) available for an array.
+    - Documentation: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce
+
     ```js
     const arrEx = [1, 2, 4];
     console.log(arrEx.reduce((elem1, elem2) => elem1 + elem2));
@@ -198,7 +203,7 @@
     const arrEx = [1, 2, 4];
     console.log(arrEx.reduce((elem1, elem2) => elem1 + elem2, c));
     // → 12
-    ```    
+    ```   
 
 ### Composing Operations
 
