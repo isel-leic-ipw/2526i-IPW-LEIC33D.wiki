@@ -99,7 +99,7 @@
             "name": "examples",
             "version": "1.0.0",
             "description": "Test examples",
-            "type": "module", // for ECMAScript Module (ESM)
+            "type": "module",
             "main": "index.js",
             "scripts": {
                 "test": "echo \"Error: no test specified\" && exit 1"
@@ -172,16 +172,18 @@
     - But it is preferable to use the extension `.mjs`.
 2. Example with `daytime.mjs` module: [Week03/Dayname-mocha-example/test/dayname-test.mjs](../Week03/Dayname-mocha-example/test/dayname-test.mjs).
 
-- To run this test (from [Week03/Power-mocha-example/](../Week03/Power-mocha-example/):
-    1. Initialize a new Node.js project: `npm init -y`
-    2. Install Mocha: `npm install mocha --save-dev`
-    3. Add `"type": "module"` to `package.json` file to enable ESM.
-    4. Modify `"scripts"` property to `"scripts": {"test": "mocha"}` in `package.json` file to enable the Mocha testing.
-    5. Run the tests from the terminal: `npm test`
+- To run these tests (from [Week03/Power-mocha-example/](../Week03/Power-mocha-example/) or [[Week03/Dayname-mocha-example/]([../Week03/Dayname-mocha-example/)):
+    1. Initialize a new Node.js project: `npm init -y`.
+    2. Install Mocha: `npm install mocha --save-dev`.
+    3. Open the `package.json` file to edit its properties:
+        1. Add `"type": "module"` to `package.json` file to enable ESM.
+        2. Modify `"scripts"` property to `"scripts": {"test": "mocha"}` in `package.json` file to enable the Mocha testing.
+        3. Optionally, change other properties values, such as `"description"`, `"name"`, and `"author"`.
+    4. Run the tests from the terminal: `npm test`
 
 ## Exercises
 
 1. Include the two functions from [**Exercise 2 and 3**](06-JS-Higher-Order-Functions#exercises) in an **ECMAScript module** so that they can be imported and reused. Create a separate module containing example code that imports this module and demonstrates how to call the functions.  
 
 2. Write a set of **unit tests** for the functions from **Exercise 2** using the **Mocha** testing framework.  
-The tests should verify that each function behaves correctly with various inputs, including edge cases
+The tests should verify that each function behaves correctly with various inputs, including edge cases.
