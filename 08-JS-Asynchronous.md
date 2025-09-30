@@ -194,7 +194,7 @@
 - This method schedules a function to be called when the promise is settled.
     - Either fulfilled or rejected.
 - Returns another Promise.
-- [Example](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise/finally)
+- [Example in the documentation.](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise/finally)
 
 ### Promise Example with setTimeout
 - `setTimeout` is used to simulate an async long operation.
@@ -206,5 +206,5 @@
 - Async functions (*e.g.*, file system I/O, network I/O) only interrupt the processing.
     - While waiting the interrupt come back, the processor can be used by another operation.
 - The follow example shows a blocked JavaScript program to illustrate this behavior.
-    - [Week04/deadly-javascript-sin.js](../Week04/deadly-javascript-sin.js)
-    - `setTimeout` async function never has CPU to set `x = 1` because while-loop is always using the CPU.
+    - [Week04/deadly-javascript-sync.js](../Week04/deadly-javascript-sync.js)
+    - `setTimeout` async function never has CPU to set `x = 1` because while-loop is always using the CPU in the single-threaded mode.
