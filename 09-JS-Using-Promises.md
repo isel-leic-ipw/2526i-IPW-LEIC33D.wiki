@@ -77,8 +77,8 @@
 ### Example 1: An HTTP Request
 
 - Objective: get the length of a response from an HTTP request.
-    - From a free API.
-- Available at: [Week04/fetch-examples/fetch-sample.mjs](../Week04/fetch-examples/fetch-sample.mjs)
+    - From a free web API.
+- Available at: [Week04/fetch-examples/fetch-chucknorris-joke.mjs](../Week04/fetch-examples/fetch-chucknorris-joke.mjs)
 - Both following codes are equivalent:
     1. Each then() return, *i.e*., a promise, is assigned to a constant individually.
         ```javascript
@@ -87,7 +87,7 @@
         const textP2 = textP.then(text => {console.log(text); return text});
         const lenP = textP2.then(text => text.length);
         const p = lenP.then(len => console.log(len));
-        p.catch((err) => {console.log("Error")});
+        p.catch((err) => {console.error("Error:", err.message)});
         ```
     2. Each then() is chained (most common way).
 
@@ -97,14 +97,14 @@
             .then(text => {console.log(text); return text})
             .then(text => text.length)
             .then(len => console.log(len))
-            .catch((err) => console.log("Error"));
+            .catch((err) => console.error("Error:", err.message));
         ```
 
 ### Example 2: Another HTTP Request
 
 - Objective: get the joke question and present the answer after ~3s.
     - From the free API: https://official-joke-api.appspot.com/random_joke
-- Available at: [Week04/fetch-examples/fetch-sample2.mjs](../Week04/fetch-examples/fetch-sample2.mjs)
+- Available at: [Week04/fetch-examples/fetch-random-joke.mjs](../Week04/fetch-examples/fetch-random-joke.mjs)
 
 ### Example 3: Multiple HTTP Requests
 - Objective: make two HTTP requests and get the sum of the length of each response.
