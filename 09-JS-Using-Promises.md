@@ -153,7 +153,7 @@
     ```
 - Example:
     - Objective: make multiple HTTP requests and get the sum of the length of each response. 
-    - available at: [Week04/fetch-examples/promise-all.js](../Week04/fetch-examples/promise-all.js).
+    - available at: [Week05/promise-concurrency/promise-all.js](../Week05/promise-concurrency/promise-all.js).
 
 ### Promise any
 
@@ -188,7 +188,7 @@
     ```
 - Example:
     - Objective: make multiple HTTP requests and get the length of the first response. 
-    - Available at: [Week04/fetch-examples/promise-any.js](../Week04/fetch-examples/promise-any.js).
+    - Available at: [Week05/promise-concurrency/promise-any.js](../Week05/promise-concurrency/promise-any.js).
 
 ### Promise race
 
@@ -213,7 +213,7 @@
     ```
 - Example:
     - Objective: make multiple HTTP requests and get the first event: in the case of a success, get the length of the response; in the case of a failure, an error. 
-    - available at: [Week04/fetch-examples/promise-race.js](../Week04/fetch-examples/promise-race.js).
+    - available at: [Week05/promise-concurrency/promise-race.js](../Week05/promise-concurrency/promise-race.js).
 
 ---
 ## Exercises
