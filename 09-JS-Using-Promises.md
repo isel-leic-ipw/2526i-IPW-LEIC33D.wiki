@@ -17,10 +17,10 @@
 ### Reading and Writing Files
 - **Example 1**:
     - Objective: read the content of a local file and print it.
-    - Available at: [Week04/fs-promise/fs-read-print.mjs](../Week04/fs-promise/fs-read-print.mjs)
+    - Available at: [Week04/fs-promise/fs-read-print.mjs](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/fs-promise/fs-read-print.mjs)
 - **Example 2**:
     - Objective: read the first line of a local file and write this line in a new file.
-    - Available at: [Week04/fs-promise/fs-read-write.mjs](../Week04/fs-promise/fs-read-write.mjs)
+    - Available at: [Week04/fs-promise/fs-read-write.mjs](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/fs-promise/fs-read-write.mjs)
 
 - Remarks:
     - `readFile` returns a promise of Buffer (with the content of the file).
@@ -32,11 +32,11 @@
 - Promises can be chained as the methods then/catch return a Promise.
 - **Example 1**:
     - Objective: read the first line of a local file and write this line in a new file.
-    - Available at: [Week04/fs-promise/fs-promise-chaining.mjs](../Week04/fs-promise/fs-promise-chaining.mjs)
+    - Available at: [Week04/fs-promise/fs-promise-chaining.mjs](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/fs-promise/fs-promise-chaining.mjs)
 
 - **Example 2**:
     - Objective: read a JSON file and extract the object.
-    - Available at: [Week04/fs-promise/fs-read-json.mjs](../Week04/fs-promise/fs-read-json.mjs)
+    - Available at: [Week04/fs-promise/fs-read-json.mjs](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/fs-promise/fs-read-json.mjs)
 
 
 
@@ -78,7 +78,7 @@
 
 - Objective: get the length of a response from an HTTP request.
     - From a free web API.
-- Available at: [Week04/fetch-examples/fetch-chucknorris-joke.mjs](../Week04/fetch-examples/fetch-chucknorris-joke.mjs)
+- Available at: [Week04/fetch-examples/fetch-chucknorris-joke.mjs](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/fetch-examples/fetch-chucknorris-joke.mjs)
 - Both following codes are equivalent:
     1. Each then() return, *i.e*., a promise, is assigned to a constant individually.
         ```javascript
@@ -104,11 +104,11 @@
 
 - Objective: get the joke question and present the answer after ~3s.
     - From the free API: https://official-joke-api.appspot.com/random_joke
-- Available at: [Week04/fetch-examples/fetch-random-joke.mjs](../Week04/fetch-examples/fetch-random-joke.mjs)
+- Available at: [Week04/fetch-examples/fetch-random-joke.mjs](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/fetch-examples/fetch-random-joke.mjs)
 
 ### Example 3: Multiple HTTP Requests
 - Objective: make two HTTP requests and get the sum of the length of each response.
-- Available at: [Week04/fetch-examples/http-requests.mjs](../Week04/fetch-examples/http-requests.mjs)
+- Available at: [Week04/fetch-examples/http-requests.mjs](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/fetch-examples/http-requests.mjs)
 
 ---
 
@@ -153,7 +153,7 @@
     ```
 - Example:
     - Objective: make multiple HTTP requests and get the sum of the length of each response. 
-    - available at: [Week05/promise-concurrency/promise-all.js](../Week05/promise-concurrency/promise-all.js).
+    - available at: [Week05/promise-concurrency/promise-all.js](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week05/promise-concurrency/promise-all.js).
 
 ### Promise any
 
@@ -188,7 +188,7 @@
     ```
 - Example:
     - Objective: make multiple HTTP requests and get the length of the first response. 
-    - Available at: [Week05/promise-concurrency/promise-any.js](../Week05/promise-concurrency/promise-any.js).
+    - Available at: [Week05/promise-concurrency/promise-any.js](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week05/promise-concurrency/promise-any.js).
 
 ### Promise race
 
@@ -213,7 +213,7 @@
     ```
 - Example:
     - Objective: make multiple HTTP requests and get the first event: in the case of a success, get the length of the response; in the case of a failure, an error. 
-    - available at: [Week05/promise-concurrency/promise-race.js](../Week05/promise-concurrency/promise-race.js).
+    - available at: [Week05/promise-concurrency/promise-race.js](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week05/promise-concurrency/promise-race.js).
 
 ---
 ## Exercises
