@@ -171,12 +171,12 @@
 
 ### Example
 
-1. Example with power built-in operation: [Week03/Power-mocha-example/test/power-test.js](../Week03/Power-mocha-example/test/power-test.js).
+1. Example with power built-in operation: [Week03/Power-mocha-example/test/power-test.js](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week03/Power-mocha-example/test/power-test.js).
     - Here, the file extension `.js` was used instead of `.mjs` (for demonstration purposes);
     - But it is preferable to use the extension `.mjs`.
-2. Example with `daytime.mjs` module: [Week03/Dayname-mocha-example/test/dayname-test.mjs](../Week03/Dayname-mocha-example/test/dayname-test.mjs).
+2. Example with `daytime.mjs` module: [Week03/Dayname-mocha-example/test/dayname-test.mjs](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week03/Dayname-mocha-example/test/dayname-test.mjs).
 
-- To run these tests (from [Week03/Power-mocha-example/](../Week03/Power-mocha-example/) or [[Week03/Dayname-mocha-example/]([../Week03/Dayname-mocha-example/)):
+- To run these tests (from [Week03/Power-mocha-example/](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week03/Power-mocha-example/) or [Week03/Dayname-mocha-example/](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week03/Dayname-mocha-example/)):
     1. Initialize a new Node.js project: `npm init -y`.
     2. Install Mocha: `npm install mocha --save-dev`.
     3. Open the `package.json` file to edit its properties:
