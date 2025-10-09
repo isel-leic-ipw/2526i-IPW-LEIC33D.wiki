@@ -143,9 +143,9 @@
 
 ---
 
-[sample-settimeout]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week05/async-await/sample-settimeout.js
-[fetch-joke-sample]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week05/async-await/fetch-joke-sample.js
-[http-requests]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week05/async-await/http-requests.js
+[sample-settimeout]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week05/async-await/sample-settimeout.js
+[fetch-joke-sample]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week05/async-await/fetch-joke-sample.js
+[http-requests]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week05/async-await/http-requests.js
 
-[fs-promise-chaining]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week04/fs-promise/fs-promise-chaining.mjs
-[fruits-json]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week04/fs-promise/fruits.json
+[fs-promise-chaining]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/fs-promise/fs-promise-chaining.mjs
+[fruits-json]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/fs-promise/fruits.json
