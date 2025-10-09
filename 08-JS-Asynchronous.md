@@ -211,7 +211,7 @@
 
 ---
 
-[sync]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week04/basic-sync-async/sync.mjs
-[async-with-callback]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week04/basic-sync-async/async-with-callback.mjs
-[async-with-promise]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week04/basic-sync-async/async-with-promise.mjs
-[deadly-javascript-sync]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week04/deadly-javascript-sync.js
+[sync]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/basic-sync-async/sync.mjs
+[async-with-callback]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/basic-sync-async/async-with-callback.mjs
+[async-with-promise]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/basic-sync-async/async-with-promise.mjs
+[deadly-javascript-sync]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week04/deadly-javascript-sync.js
