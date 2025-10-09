@@ -118,25 +118,34 @@
 
 ### Examples with async/await:
 1. Examples with `setTimeout` as async function (and their equivalences with then method):
-    - Available at: [Week05/async-await/sample-settimeout.js](../Week05/async-await/sample-settimeout.js)
+    - Available at: [Week05/async-await/sample-settimeout.js][sample-settimeout]
 
 2. Example with `fetch` as async function:
     - Objective: get the joke question and present the answer after ~5s.
-    - Available at: [Week05/async-await/fetch-sample2.js](../Week05/async-await/fetch-joke-sample.js)
+    - Available at: [Week05/async-await/fetch-sample2.js][fetch-joke-sample]
 
 3. Another example with `fetch` as async function:
     - Objective: make two HTTP requests and get the sum of the length of each response.
-    - Available at: [Week05/async-await/http-requests.js](../Week05/async-await/http-requests.js)
+    - Available at: [Week05/async-await/http-requests.js][http-requests]
 
 ---
 ## Exercises
 
-1. Implement the async/await version for the example available at: [Week04/fs-promise/fs-promise-chaining.mjs](../Week04/fs-promise/fs-promise-chaining.mjs). The goal is to read a text file and writing the first line in another file.
+1. Implement the async/await version for the example available at: [Week04/fs-promise/fs-promise-chaining.mjs][fs-promise-chaining]. The goal is to read a text file and writing the first line in another file.
 
 2. Implement two versions of an application that fetches more than one URL and counts the occurrence of a given word in the content response of each one.
     1. Using Promises explicitly
     2. Using the async/await style
 
-3. Implement two versions of an application to read a JSON file (available at: [Week04/fs-promise/fruits.json](../Week04/fs-promise/fruits.json)) and write in another file an object with a single property named "links". The property value is an array with the links of the fruit images from the original object.
+3. Implement two versions of an application to read a JSON file (available at: [Week04/fs-promise/fruits.json][fruits-json]) and write in another file an object with a single property named "links". The property value is an array with the links of the fruit images from the original object.
     1. Using Promises explicitly
     2. Using the async/await style
+
+---
+
+[sample-settimeout]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week05/async-await/sample-settimeout.js
+[fetch-joke-sample]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week05/async-await/fetch-joke-sample.js
+[http-requests]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week05/async-await/http-requests.js
+
+[fs-promise-chaining]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week04/fs-promise/fs-promise-chaining.mjs
+[fruits-json]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week04/fs-promise/fruits.json
