@@ -194,7 +194,7 @@ The tests should verify that each function behaves correctly with various inputs
 
 ---
 
-[power-test]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week03/Power-mocha-example/test/power-test.js
-[dayname-test]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week03/Dayname-mocha-example/test/dayname-test.mjs
-[Power-mocha-example]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week03/Power-mocha-example/
-[Dayname-mocha-example]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC34D/blob/main/Week03/Dayname-mocha-example/
+[power-test]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week03/Power-mocha-example/test/power-test.js
+[dayname-test]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week03/Dayname-mocha-example/test/dayname-test.mjs
+[Power-mocha-example]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week03/Power-mocha-example/
+[Dayname-mocha-example]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week03/Dayname-mocha-example/
