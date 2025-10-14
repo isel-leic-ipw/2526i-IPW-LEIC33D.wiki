@@ -3,6 +3,7 @@
 > "The World Wide Web (WWW, or simply Web) is an information space in which the items of interest, referred to as resources, are identified by global identifiers called Uniform Resource Identifiers (URI)."
 >
 > Source: [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
+
 - *Directory tree model* is not good enough!
     - Need *hypertext* to link the resources.
 - Web Application:
@@ -99,10 +100,10 @@
       urn:example:animal:ferret:nose
     ```
 - Details:
-    - userinfo: an `username:password` (not used anymore for security reasons).
-    - path: hierarchical path with segments separated by slash `/`.
-    - query: is preceded by a question mark `?`, consisting of a **query string** of non-hierarchical data.
-    - fragment: is preceded by a hash `#` that contains a fragment identifier providing direction to a secondary resource (*e.g.*, section).
+    - `userinfo`: an `username:password` (not used anymore for security reasons).
+    - `path`: hierarchical path with segments separated by slash `/`.
+    - `query`: is preceded by a question mark `?`, consisting of a **query string** of non-hierarchical data.
+    - `fragment`: is preceded by a hash `#` that contains a fragment identifier providing direction to a secondary resource (*e.g.*, section).
 
 ### URI Schemes
 
@@ -111,14 +112,15 @@
 - Examples of popular schemes:
     - http, https, ftp, mailto, file, data.
 - Examples of URIs from various schemes:
-    - http://weather.example.com/
-    - mailto:joe@example.org
-    - ftp://example.org/aDirectory/aFile
-    - news:comp.infosystems.www
-    - tel:+1-816-555-1212
-    - ldap://ldap.example.org/c=GB?objectClass?one
-    - urn:isbn:0-486-27557-4
-- In http://weather.example.com/, the "http" part is a URI scheme name.
+    - `http://weather.example.com/`
+    - `mailto:joe@example.org`
+    - `ftp://example.org/aDirectory/aFile`
+    - `file:///etc/fstab`
+    - `news:comp.infosystems.www`
+    - `tel:+1-816-555-1212`
+    - `ldap://ldap.example.org/c=GB?objectClass?one`
+    - `urn:isbn:0-486-27557-4`
+- In `http://weather.example.com/`, the "http" part is a URI scheme name.
 - The Internet Assigned Numbers Authority (IANA) maintains a registry of mappings between URI scheme names and scheme specifications.
     - All URI schemes: https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml
     - 'http' URI scheme is defined in [RFC2616](https://www.ietf.org/rfc/rfc2616.txt).
@@ -146,10 +148,12 @@
 ### URN
 
 - Uniform Resource Name (URN).
+- URN is a URI that uses the `urn` scheme.
 - URNs are intended to serve as persistent, location-independent, resource identifiers.
 - IANA URN schemes: https://www.iana.org/assignments/urn-namespaces/urn-namespaces.xhtml
 - Examples:
     - urn:isbn:0-486-27557-4
+        - ISBN search: https://isbnsearch.org/
     - urn:uuid:6e8bc430-9c3a-11d9-9669-0800200c9a66
 
 ### URL: Query Strings
@@ -258,7 +262,7 @@
     4. Client error responses (400 – 499)
         - *e.g.*, code `400 Bad Request` indicates a client request error.
         - *e.g.*, code `404 Not Found` indicates that the server cannot find the requested resource.
-            - Example of art for 404 error code: https://surfonthe.net/clever-404-error-pages/
+            - Example of arts for 404 error code: https://surfonthe.net/clever-404-error-pages/
         - *e.g.*, code `401 Unauthorized` indicates that the client has no credentials for the request resource.
         - *e.g.*, code `403 Forbidden` indicates that the client has valid credentials but does not have permissions for the request resource.
     5. Server error responses (500 – 599)
