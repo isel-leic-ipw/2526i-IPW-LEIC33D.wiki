@@ -368,6 +368,24 @@
 - Request Samples: [Week06/rest-client-examples/requests.http][request-samples]
 - Some examples of Status code: [Week06/rest-client-examples/requests.http][request-status-code]
 
+### Installing Key API
+
+- Create the file `.vscode/settings.json` in the main project directory with the content:
+    ```json
+    {
+        "rest-client.environmentVariables": {
+            "sandbox": {
+                "KEY": "your token key goes here"
+            }
+        }
+    }
+    ```
+- Create the file `.vscode/.gitignore` with the content:
+    ```text
+    settings.json
+    ```
+    - This will avoid push your key value to the GitHub repository.
+
 ---
 
 [test-http-get-fetch]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week06/fetch-http-examples/test-http-get-fetch.mjs
