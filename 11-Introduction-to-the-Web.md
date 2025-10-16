@@ -361,14 +361,16 @@
 
 - HTTP GET: [Week06/fetch-http-examples/test-http-get-fetch.mjs][test-http-get-fetch]
 - HTTP POST: [Week06/fetch-http-examples/test-http-post-fetch.mjs][test-http-post-fetch]
+- HTTP requests for the Football API: [Week06/fetch-http-examples/test-api-football.mjs][test-api-football]
 
 ## Request Examples with Rest Client
 
 - Rest Client is an VSCode extension.
-- Request Samples: [Week06/rest-client-examples/requests.http][request-samples]
-- Some examples of Status code: [Week06/rest-client-examples/requests.http][request-status-code]
+- General request samples: [Week06/rest-client-examples/requests-samples.http][request-samples]
+- Football API request samples: [Week06/rest-client-examples/requests-footballAPI.http][requests-footballAPI]
+- Some examples of Status code: [Week06/rest-client-examples/request-status-code.http][request-status-code]
 
-### Installing Key API
+### Installing Key Token for an API
 
 - Create the file `.vscode/settings.json` in the main project directory with the content:
     ```json
@@ -380,15 +382,23 @@
         }
     }
     ```
-- Create the file `.vscode/.gitignore` with the content:
-    ```text
-    settings.json
-    ```
-    - This will avoid push your key value to the GitHub repository.
+- `KEY` is the environment variable name (you can choose any name).
+    - Use this env. variable in the headers of an HTTP request using the API, such as:
+        ```http
+        GET http://api.football-data.org/v4/matches
+        X-Auth-Token: {{ KEY }}
+        ```
+- Avoiding pushing the KEY value in a GitHub repository:
+    - Create the file `.vscode/.gitignore` with the content:
+        ```text
+        settings.json
+        ```
 
 ---
 
 [test-http-get-fetch]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week06/fetch-http-examples/test-http-get-fetch.mjs
 [test-http-post-fetch]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week06/fetch-http-examples/test-http-post-fetch.mjs
+[test-api-football]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week06/fetch-http-examples/test-api-football.mjs
 [request-samples]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week06/rest-client-examples/request-samples.http
+[requests-footballAPI]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week06/rest-client-examples/requests-footballAPI.http
 [request-status-code]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week06/rest-client-examples/request-status-code.http
