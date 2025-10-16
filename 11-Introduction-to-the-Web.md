@@ -357,12 +357,6 @@
 - View response:
     - Inspect mode in the browser, tab *Network*.
 
-## Request Examples with Fetch
-
-- HTTP GET: [Week06/fetch-http-examples/test-http-get-fetch.mjs][test-http-get-fetch]
-- HTTP POST: [Week06/fetch-http-examples/test-http-post-fetch.mjs][test-http-post-fetch]
-- HTTP requests for the Football API: [Week06/fetch-http-examples/test-api-football.mjs][test-api-football]
-
 ## Request Examples with Rest Client
 
 - Rest Client is an VSCode extension.
@@ -393,6 +387,12 @@
         ```text
         settings.json
         ```
+
+## Request Examples with Fetch
+
+- HTTP GET: [Week06/fetch-http-examples/test-http-get-fetch.mjs][test-http-get-fetch]
+- HTTP POST: [Week06/fetch-http-examples/test-http-post-fetch.mjs][test-http-post-fetch]
+- HTTP requests for the Football API: [Week06/fetch-http-examples/test-api-football.mjs][test-api-football]
 
 ---
 
