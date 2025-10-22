@@ -73,7 +73,7 @@
 ### Some HTTP Methods
 
 - All HTTP methods receives a `path` and `callback` as argument.
-    - `path` is the URI path.
+    - `path` is the route URI path.
     - `callback` is a function that receives a `Request` and `Response` objects as argument.
 - `app.get(path, callback [, callback ...])`
     - Routes HTTP GET requests to the specified path with the specified callback functions.
@@ -114,6 +114,16 @@
     });
     ```
     - The string `'/user/:id'` denotes an endpoint URI with the parameter `id`.
+    - Example of path request: `/user/33` where 33 is the value of `req.params.id`.
+- Example with `query` property:
+    ```javascript
+    app.get('/users', (req, res) => {
+        res.send(`Users ${req.query}`);
+    });
+    ```
+    - Example of a path with query string: `/users?limit=5&offset=10`
+    - The value of `req.query` is: `{limit: 5, offset: 10}`
+    - Note that the query string never is part of the route path of Express.
 - [Documentation here](https://expressjs.com/en/5x/api.html#req).
 
 ### HTTP Response
@@ -134,7 +144,7 @@
         ```
 - `res.send([body])`
     - Sends the HTTP response.
-    - The body parameter can be a Buffer object, a String, an object, Boolean, or an Array.
+    - The body parameter can be a Buffer object, a String, an Object, Boolean, or an Array.
     - For example:
         ```javascript
         // With a new buffer filled with the letters 'abc':
@@ -234,7 +244,7 @@ function sendHello(req, res){
         ```
 ### Basic functionalities (CRUD)
 - **Create**: set a new task, generating an URI for it;
-    - The URI contains the id task.
+    - The generated URI contains the id task.
 - **Read**: get a task by the URI and/or get a list of tasks;
 - **Update**: modify a task by the URI;
 - **Delete**: delete a task by the URI.
@@ -252,6 +262,7 @@ function sendHello(req, res){
 
 ### Defining CRUD Methods
 - `getAllTasks`: obtains all tasks (id and tittle);
+    - Can contain a filter search as a query string.
 - `getTask`: obtains a task by id;
 - `addTask`: create a new task (server gives an id);
 - `updateTask`: update a task by id;
@@ -329,15 +340,33 @@ app.put("/tasks/:id", updateTask);
     ```javascript
     function getAllTasks(req, res){
         res.set("Content-Type", "application/json");
-        res.send(JSON.stringify(TASKS));
+        res.send(JSON.stringify({tasks: TASKS}));
     }
     ```
 - Using json method (the same as above):
     ```javascript
     function getAllTasks(req, res){
-        res.json(TASKS);
+        res.json({tasks: TASKS});
     }
     ```
+
+#### Get All Tasks with Query String
+
+- For get requests such as: `http://localhost:8000/tasks?search=HTTP`
+- `search=HTTP` is a query string.
+    - Then `req.query` object contains the query string object `{search: 'HTTP'}`.
+- The code of `getAllTasks` is modified to:
+```javascript
+function getAllTasks(req, res){
+  if ("search" in req.query){
+    let searchTasks = TASKS.filter(task => (task.title.includes(req.query["search"]) || 
+      task.description.includes(req.query["search"])))
+    res.json({tasks: searchTasks})
+  }
+  else
+    res.json({tasks: TASKS});
+}
+```
 
 #### Delete task
 
@@ -381,8 +410,8 @@ app.put("/tasks/:id", updateTask);
 
 #### Add Task
 
-- Require the middleware function `express.json()` to parser the request body.
-    - Define `app.use(express.json())` before.
+- Requires the middleware function `express.json()` to parser the request body.
+    - Needs `app.use(express.json())` before.
     ```javascript
     function addTask(req, res){
         // Build the task:
@@ -401,8 +430,7 @@ app.put("/tasks/:id", updateTask);
 
 #### Update Task
 
-- Require the middleware function `express.json()` to parser the request body.
-    - Define `app.use(express.json())` before.
+- Needs `app.use(express.json())` before to parser the request body.
     ```javascript
     function updateTask(req, res){
         // Find the task index.
@@ -441,7 +469,7 @@ Using the **Express** framework in Node.js, create a **Web API** to manage a col
 
 - `id` – automatically generated unique identifier
 - `name` – string representing the book's name
-- `authors` – array of strings representing the authors' name
+- `authors` – array of strings representing the authors' names
 - `pages` – number of pages
 
 #### Requirements
