@@ -15,4 +15,4 @@
 9. [JavaScript: Using Promises](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/09-JS-Using-Promises)
 10. [JavaScript: Async/Await](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/10-JS-Async-Await)
 11. [Introduction to the Web](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/11-Introduction-to-the-Web)
-12. [Introduction to the Express Framework](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/12-Express-Framework)
+12. [Express Framework](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/12-Express-Framework)
