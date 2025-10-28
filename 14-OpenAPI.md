@@ -53,13 +53,13 @@
                 description: Optional extended description in CommonMark or HTML.
                 responses:
                     "200": # status code
-                    description: A JSON array of user names
-                    content:
-                        application/json:
-                        schema:
-                            type: array
-                            items:
-                                type: string
+                        description: A JSON array of user names
+                        content:
+                            application/json:
+                            schema:
+                                type: array
+                                items:
+                                    type: string
     ```
 
 ## OpenAPI for Tasks Web API
