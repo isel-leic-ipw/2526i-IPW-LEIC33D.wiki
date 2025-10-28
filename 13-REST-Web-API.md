@@ -269,8 +269,28 @@
     }
     ```
 
+### Getting Token in the Tasks Web API
+
+- Remembering the header syntax:
+```http
+Authentication: Bearer <token>
+```
+
+```javascript
+// Auxiliary module function
+function getToken(req) {
+  const authHeader = req.get("Authorization");
+  if (authHeader){
+    const tokenParts = authHeader.split(" ");
+    if(tokenParts && tokenParts[0] == "Bearer") {
+        return tokenParts[1];
+    }
+  }
+}
+```
+
 ### Complete Code
-- Available at: [Week07/example-tasks-v0.0.3/][example-tasks-v0.0.3/]
+- Available at: [Week07/example-tasks-v0.1.0/][example-tasks-v0.1.0/]
 
 ### Testing with Rest Client
 
@@ -299,5 +319,5 @@
     ---
 
     [example-tasks-v0.0.2]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week07/example-tasks-v0.0.2
-    [example-tasks-v0.0.3]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week07/example-tasks-v0.0.3
+    [example-tasks-v0.1.0]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week07/example-tasks-v0.1.0
 
