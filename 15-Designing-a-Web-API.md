@@ -47,13 +47,9 @@
 ## 3. Web API Modules
 
 - In this step, the web API module only has a view of HTTP **requests** and **responses**, and the return **output from service modules**.
-    - Can not define all HTTP status codes: responsibility of the services modules.
-    - For while, can only define:
-        - Success statuses (*e.g.*, 200, 201);
-        - Status code 401, missing token;
-        - A generic status code error, such as 404 (Not Found).
-    - Error status code will be better defined later...
-- Tasks Web API: there are 2 modules.
+    - Interface with server: requests and responses.
+    - Interface with services module: internal decision (*e.g.*, an object representing the state).
+- Tasks Web API: there are 2 web API modules.
     - for Users: `web/api/users-web-api.mjs`;
     - for Tasks: `web/api/tasks-web-api.mjs`.
 
@@ -336,12 +332,12 @@ export function errorToHttp(e) {
 
 #### Processing Requests
 
-- All operations (`e.g.`, getAllTasks, getTask, addTask, ...) need to verify the token request.
+- All operations (*e.g.*, getAllTasks, getTask, addTask, ...) need to verify the token request.
 - Moreover, all operations need to handle the internal error code and convert to HTTP-response status code.
 - For these reasons, a function called `processRequest` will be implemented to handle the processing of requests.
     - Input: a function representing the main operation.
     - Output: a function that receives request and response objects wrapping an operation.
-    - All previous operations (e.g., getAllTasks, getTask, addTask, ...) will be replace by a respective internal (non-exported) function with prefix `internal_`.
+    - All previous operations *(e.g.*, getAllTasks, getTask, addTask, ...) will be replaced by a respective internal (non-exported) function with prefix `internal_`.
         - Example for `getAllTasks`: `internal_getAllTasks`.
 
 ```javascript
@@ -379,7 +375,7 @@ function processRequest(operation){
   };
 }
 ```
-- Then, `internal_getAllTasks` becomes:
+- Then, `internal_getAllTasks` contains the specific:
 ```javascript
 function internal_getAllTasks(req, res){
   const output = tasksServices.getAllTasks(req.query, req.userToken);
