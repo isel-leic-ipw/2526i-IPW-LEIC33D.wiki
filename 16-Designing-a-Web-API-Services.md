@@ -141,11 +141,14 @@ describe("Testing Tasks Management API services", () => {
   - if there is no query string, then returns the tasks object;
   - verify the query string;
   - if there is a search query string, then search the query in tasks and returns the result.
-  
+- Input: a query object (or an empty object {}) and a user token (String).
+- Output: an array of tasks or an internal error object. 
+- `usersServices` is the users-services module that imports the mock users-data module.
+- `tasksData` is the mock tasks-data module with:
+  - `getAllTask` function to return all tasks from an user;
+  - `searchTasks` function to return a subset of tasks searched by the query string.
 
 ```javascript
-// Input: a query object (or an empty object {}) and a user token (String).
-// Output: an array of tasks or an internal error object.
 export function getAllTasks(query, userToken){
   const userId = usersServices.getUserId(userToken);
 
@@ -167,10 +170,11 @@ export function getAllTasks(query, userToken){
 ```
 
 - **Testing with Mocha** (example):
-  - The mock tasks-data module only operates over the data to get, add, update and delete tasks.
-    - All main verifications are done by service and web API modules.
+  - The mock tasks-data module operates over the data to get, add, update and delete tasks.
+    - All error verifications are done by service and web API modules.
+    - Data handling and verification are also performed by the tasks-data module.
     - There are 10 predefined tasks divided alternately between 2 users (each user has 5 tasks) from mock users-data module.
-  - [Week09/example-tasks-v1.1.0/data/mock-tasks-data-mem.mjs][mock-tasks-data]
+    - The mock tasks-data module is available at: [Week09/example-tasks-v1.1.0/data/mock-tasks-data-mem.mjs][mock-tasks-data]
 
 ```javascript
 describe("Testing Tasks Management API services with mock tasks data", () => {
@@ -223,20 +227,23 @@ describe("Testing Tasks Management API services with mock tasks data", () => {
 });
 ```
 
-#### Add Task
+#### Get Task
 
-- `tasksData` is the mock tasks-data module.
-  - This module provides a function to validate the new task.
+- Input: an idTask (Number) and a userToken (String).
+- Output: a task or a internal error object.
+- `tasksData` is the mock tasks-data module with `getTask` function.
 
 ```javascript
-// Input: a new task object.
-// Output: a task or a internal error object.
-export function addTask(newTask, userToken){
-  const userId = usersServices.getUserId(userToken);
-  if (! tasksData.isValidTask(newTask)){
-    return errors.INVALID_TASK();
+export function getTask(idTask, userToken){
+  if (! Number(idTask) || idTask < 0) {
+    return errors.INVALID_PARAMETER(idTask);
   }
-  return tasksData.addTask(newTask, userId);
+  const userId = usersServices.getUserId(userToken);
+  const task = tasksData.getTask(idTask, userId);
+  if (! task) {
+    return errors.TASK_NOT_FOUND(idTask);
+  }
+  return (task);
 }
 ```
 
@@ -270,6 +277,50 @@ describe("Testing Tasks Management API services with mock tasks data", () => {
       const task = tasksServices.getTask(idTask, userToken);
       // Assert
       assert.deepStrictEqual(task, errors.TASK_NOT_FOUND(idTask));
+    });
+  });
+});
+```
+
+#### Add Task
+
+- `tasksData` is the mock tasks-data module.
+  - This module provides a function to validate the new task.
+
+```javascript
+// Input: a new task object.
+// Output: a task or a internal error object.
+export function addTask(newTask, userToken){
+  const userId = usersServices.getUserId(userToken);
+  if (! tasksData.isValidTask(newTask)){
+    return errors.INVALID_TASK();
+  }
+  return tasksData.addTask(newTask, userId);
+}
+```
+
+- **Testing with Mocha** (case of success example):
+
+```javascript
+describe("Testing Tasks Management API services with mock tasks data", () => {
+  // Arrange
+  // User 2 token
+  describe("Adding a task", () => {
+    // Arrange
+    const newTask = {
+      title: `A new Task`,
+      description: `This is the description fo the new task.` 
+    }
+
+    it("Adding a task for user 2", () => {
+      // Arrange
+      const expectedTask = Object.assign({}, newTask, {id: 10, userId: userId});
+      // Act
+      const addedTask = tasksServices.addTask(newTask, userToken);
+      const taskGet = tasksServices.getTask(addedTask.id, userToken);
+      // Assert
+      assert.deepStrictEqual(addedTask, expectedTask, "addTask should return a task of id 10");
+      assert.deepStrictEqual(taskGet, addedTask, "getTask should return the added task");
     });
   });
 });
