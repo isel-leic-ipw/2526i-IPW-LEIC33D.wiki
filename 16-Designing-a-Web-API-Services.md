@@ -166,7 +166,7 @@ export function getAllTasks(query, userToken){
 }
 ```
 
-- **Testing with Mocha**:
+- **Testing with Mocha** (example):
   - The mock tasks-data module only operates over the data to get, add, update and delete tasks.
     - All main verifications are done by service and web API modules.
     - There are 10 predefined tasks divided alternately between 2 users (each user has 5 tasks) from mock users-data module.
@@ -240,7 +240,7 @@ export function addTask(newTask, userToken){
 }
 ```
 
-- **Testing with Mocha**:
+- **Testing with Mocha** (example):
 
 ```javascript
 describe("Testing Tasks Management API services with mock tasks data", () => {
