@@ -257,7 +257,7 @@
     );
     ```
 
-- This simple middleware example is available at: [Week10/simple-middleware-example/][simple-middleware-example]
+- This simple middleware example is available at: [Week10/middleware-error-handling/][middleware-error-handling]
 
 ## Web API Conclusion
 
@@ -388,6 +388,6 @@
 
 ---
 [cors-problem]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week10/cors-problem/index.html
-[simple-middleware-example]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week10/simple-middleware-example/
+[middleware-error-handling]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week10/middleware-error-handling/
 [example-tasks-v1.3.1]: https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/blob/main/Week10/example-tasks-v1.3.1/
 
