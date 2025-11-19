@@ -27,3 +27,7 @@
 17. [Designing a Web API: Dependency Injection](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/17-Designing-a-Web-API-DI)
 18. [Designing a Web API: Asynchronous Data Module](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/18-Designing-a-Web-API-Async-Data)
 19. [Express Middleware and Web API Conclusion](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/19-Express-Middleware-and-Web-API-Conclusion)
+20. [HTML and CSS Overview](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/20-HTML-and-CSS-Overview)
+21. [Template Engine](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/21-Template-Engine)
+22. [Elasticsearch](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/22-Elasticsearch)
+23. [Authentication with Passport](https://github.com/isel-leic-ipw/2526i-IPW-LEIC33D/wiki/23-Authentication-with-Passport)
