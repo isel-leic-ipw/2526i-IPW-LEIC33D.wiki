@@ -22,7 +22,7 @@
     - Root Node: the topmost node in the structure, with no parent.
     - Parent Node: a node that has one or more child nodes connected to it.
     - Child Node: a node that is connected to a parent node.
-    Leaf Node: a node at the end of a branch that has no children.
+    - Leaf Node: a node at the end of a branch that has no children.
     - Edges: the lines connecting the nodes, representing the relationships between them. 
 - At the highest level of abstraction, an HTML document contains two elements:
     - `head`: 
@@ -213,6 +213,34 @@
 - Example available at: [Week11/html-samples/Sample4.html][html-sample4]
 
 
+### Buttons
+
+- A button is useful to create interaction with the user and trigger events.
+- Tag `input` with `type="button"`:
+
+    ```html
+        <input type="button" value="Click here">
+
+    ```
+
+- Tag `button`:
+
+    ```html
+        <button type="button">Click here!</button>
+    ```
+
+- Any HTML element (*e.g.*, a button) has attribute to handle events, such as click, page loading, ...
+- Example of the attribute `onclick` in a `button`:
+    - Allows to define an action to the button for the click event.
+    - The action is a Javascript code.
+    ```html
+    <button type="button" onclick='console.log("Console message!");'>
+        Generate a console.log()
+    </button>
+    ```
+
+- Example available at: [Week11/html-samples/Sample8.html][html-sample8]
+
 ### Forms
 
 - An **HTML form** is used to obtain user inputs.
@@ -279,7 +307,7 @@
     - `<select>`: defines a dropdown list.
     - `<option>`: defines an option that can be selected (inside a `<select>`).
     - `<optgroup>`: defines a group of related options in a dropdown list.
-    - `<button>`: defines a button (as described earlier).
+    - `<button>`: defines a button.
     - `<fieldset>`: used to group related data in a form.
     - `<legend>`: defines a caption for the `<fieldset>` element.
     - `<datalist>`: specifies a list of predefined options for an `<input>` element.
@@ -322,25 +350,6 @@
 
 - Example available at: [Week11/html-samples/Sample6.html][html-sample6]
 
-
-#### Submission Button
-
-- A button is useful to create interaction with the user and trigger events.
-- There is `input` with `type="button"`.
-
-    ```html
-        <input type="button" value="Click here">
-
-    ```
-
-- There is also the `button` tag.
-
-    ```html
-        <button type="button">Click here!</button>
-    ```
-
-- Example available at: [Week11/html-samples/Sample8.html][html-sample8]
-
 #### Form Method: POST
 
 - In POST, the message goes in the body with the `Content_type` *URL-encoded*:
@@ -349,6 +358,7 @@
     - key: value of the "name" field;
     - value: value of the "value" field or input value (*e.g.*, value of the text box).
     - Example: `name="Ana"&surname="Silva"`
+- For sensitive data, this is the recommended method.
 
 #### Form Method: GET
 
